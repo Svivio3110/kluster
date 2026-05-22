@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "kluster",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["next", "dev", "-p", "3471"],
+      "port": 3471
+    }
+  ]
+}
